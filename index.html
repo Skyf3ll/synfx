@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SYNFX: the trading journal for MT5</title>
+<meta name="description" content="SYNFX logs your MetaTrader 5 trades, shows your real stats and keeps a daily journal next to them. Free to try on Windows.">
+<meta property="og:title" content="SYNFX: the trading journal for MT5">
+<meta property="og:description" content="Your MT5 trades, logged for you. Free to try on Windows.">
+<meta property="og:image" content="https://skyf3ll.github.io/synfx/img/logo.png">
+<link rel="icon" href="img/logo.png">
+<style>
+  :root { color-scheme: dark; --bg: #05080b; --card: #0d141a; --line: #1c2a33; --text: #eef4f7; --dim: #9fb0ba; --green: #2dffb0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: radial-gradient(900px 600px at 50% -80px, #0d3a2c 0, transparent 70%) no-repeat, var(--bg); color: var(--text); font: 17px/1.6 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 1040px; margin: 0 auto; padding: 40px 20px 72px; }
+  header { text-align: center; }
+  .logo { width: 132px; height: 132px; border-radius: 50%; }
+  h1 { font-size: clamp(34px, 7vw, 62px); line-height: 1.08; margin: 18px 0 12px; font-weight: 800; letter-spacing: -.02em; text-wrap: balance; }
+  h1 span { color: var(--green); }
+  h2 { font-size: 26px; margin: 64px 0 16px; }
+  .lead { max-width: 620px; margin: 0 auto 28px; color: var(--dim); font-size: 19px; }
+  .button { display: inline-block; background: var(--green); color: #03130c; font-weight: 700; font-size: 19px; text-decoration: none; padding: 15px 32px; border-radius: 12px; }
+  .button:hover { background: #7dffce; }
+  a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+  .small { color: var(--dim); font-size: 15px; margin-top: 12px; }
+  .hero { width: 100%; height: auto; margin-top: 44px; border: 1px solid #1f6b51; border-radius: 16px; box-shadow: 0 0 70px rgba(45, 255, 176, .16); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+  figure { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  figure img { display: block; width: 100%; height: auto; }
+  figcaption { padding: 16px 18px 20px; color: var(--dim); }
+  figcaption b { display: block; color: var(--text); font-size: 18px; }
+  ol { padding-left: 22px; } li { margin: 8px 0; } li::marker { color: var(--green); font-weight: 700; }
+  code { background: #101a21; border: 1px solid var(--line); border-radius: 6px; padding: 1px 7px; font-size: 15px; overflow-wrap: anywhere; }
+  .note { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 6px 22px; }
+  footer { margin-top: 64px; padding-top: 22px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14px; }
+  footer a, .note a { color: var(--green); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="logo" src="img/logo.png" alt="SYNFX logo" width="132" height="132">
+    <h1>Stop guessing.<br><span>Start journaling.</span></h1>
+    <p class="lead">SYNFX logs your MetaTrader 5 trades, shows what's really working and keeps a daily journal next to them.</p>
+    <a class="button" href="https://github.com/Skyf3ll/synfx/releases/latest/download/SYNFX-Setup.exe">Download for Windows</a>
+    <p class="small">Free to try · Windows 10 or 11 · about 116 MB</p>
+    <img class="hero" src="img/dashboard.jpg" alt="SYNFX dashboard with profit and loss, win rate, profit factor and equity curve" width="1600" height="930">
+  </header>
+
+  <h2>What you get</h2>
+  <div class="grid">
+    <figure><img src="img/analytics.jpg" alt="Analytics page with an equity curve and win/loss ratio" width="1600" height="930" loading="lazy"><figcaption><b>See what works</b>Win rate, profit factor, average trade and your equity curve.</figcaption></figure>
+    <figure><img src="img/calendar.jpg" alt="Calendar with winning and losing days" width="1600" height="930" loading="lazy"><figcaption><b>Your month at a glance</b>Good days in green, bad days in red.</figcaption></figure>
+    <figure><img src="img/journal.jpg" alt="Daily journal page" width="1600" height="930" loading="lazy"><figcaption><b>A journal that sits with your trades</b>Write a note each day and read it back later.</figcaption></figure>
+  </div>
+  <p class="small">Screenshots show made-up demo data.</p>
+
+  <h2>Install</h2>
+  <ol>
+    <li>Download <b>SYNFX-Setup.exe</b> and open it.</li>
+    <li>Windows may say "Windows protected your PC", because the app isn't code-signed yet. Choose <b>More info</b>, then <b>Run anyway</b>.</li>
+    <li>Create an account in the app and confirm your email address.</li>
+  </ol>
+
+  <h2>Connect MetaTrader 5</h2>
+  <div class="note">
+    <ol>
+      <li>Install the 64-bit MT5 desktop terminal and sign in to your account.</li>
+      <li>Install <a href="https://www.python.org/downloads/windows/">Python (64-bit)</a>.</li>
+      <li>In the folder where you installed SYNFX, open <code>resources\mt5-connector</code> and run <code>Install MT5 Connector.bat</code> once.</li>
+      <li>Open SYNFX with MT5 running. Your closed trades from the last 90 days come in automatically.</li>
+    </ol>
+  </div>
+  <p class="small">No MT5? You can add trades by hand.</p>
+
+  <footer>
+    SYNFX is a journal, not financial advice, and it doesn't promise profits. Trading carries risk. MetaTrader 5 is a trademark of MetaQuotes; SYNFX is not affiliated with them.
+    <br><a href="https://github.com/Skyf3ll/synfx/releases">All versions and file checksums</a>
+  </footer>
+</main>
+</body>
+</html>
